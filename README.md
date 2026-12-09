@@ -68,8 +68,9 @@ plt.tight_layout()
 plt.show()
 ```
 ## Output:
-<img width="1367" height="292" alt="image" src="https://github.com/user-attachments/assets/6d316eb0-0d16-434a-bfb4-7e6fba37a8d7" />
-<img width="1367" height="595" alt="image" src="https://github.com/user-attachments/assets/020276ca-d95e-427f-a136-6de35ccf10e1" />
+<img width="1220" height="277" alt="image" src="https://github.com/user-attachments/assets/8843911f-c814-49de-b606-eed429b4da4e" />
+<img width="1237" height="545" alt="image" src="https://github.com/user-attachments/assets/b9088ab7-062d-467a-9425-f28c60c9738a" />
+
 
 ## Result
 The input image was successfully loaded using OpenCV and converted into grayscale. The original image was displayed using Matplotlib after converting its color format from BGR to RGB.
